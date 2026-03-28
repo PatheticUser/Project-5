@@ -1,7 +1,4 @@
 # Database to DataFrame: PostgreSQL + Pandas Ingestion Pipeline
-**Mastering Production Data Collection for NLP & ML Engineering**
-
----
 
 ## Project Overview
 Every data science workflow begins with a single, critical step: **data collection**. In production environments, the most valuable data lives in relational databases—not in CSV files. This project demonstrates a complete professional pipeline from a **NeonDB (Serverless PostgreSQL)** instance to a **Pandas DataFrame** ready for high-performance analysis.
@@ -97,15 +94,3 @@ Running `performance_analyzer.py` reveals the efficiency of the ingestion stack.
     Open `exploration.ipynb` in your favorite IDE or JupyterLab for a guided walkthrough.
 
 ---
-
-## Learning Outcomes
-- [x] Configure and connect to cloud-native PostgreSQL (NeonDB).
-- [x] Design relational schemas and populate data via batch SQL.
-- [x] Compare three distinct Python-PostgreSQL driver architectures.
-- [x] Master parameterized queries to prevent SQL injection.
-- [x] Implement chunked reading for memory-intensive datasets.
-- [x] Understand the paradigm shift brought by Apache Arrow and ADBC.
-
----
-**The School of Artificial Intelligence (SAI)** | NLP Engineering | NAVTTC | Corvit Systems | Digital Pakistan
-| NAVTTC | Corvit Systems | Digital Pakistan
